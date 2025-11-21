@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Sony_Playstation")(type "KiCad")(uri "${KIPRJMOD}/Sony_Playstation.kicad_sym")(options "")(descr ""))
+)
